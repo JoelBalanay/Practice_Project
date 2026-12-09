@@ -1,10 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Casa Sorel, a private coastal residence</title>
-  <meta name="description" content="Casa Sorel is a single private Mediterranean coastal residence let to one party at a time, with direct booking.">
+  <title>La Casa De Papel</title>
+  <meta name="description"
+    content="La Casa De Papel is a single private Mediterranean coastal residence let to one party at a time, with direct booking.">
   <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -12,14 +14,16 @@
   <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./styles.css">
 </head>
+
 <body>
   <div id="stage-loader" class="stage-loader" aria-hidden="true">
-    <span class="stage-loader__mark">Casa Sorel</span>
+    <span class="stage-loader__mark">La Casa De Papel</span>
   </div>
 
   <!-- Minimal Bar-Free Corner Header (hidden at p = 0) -->
   <header id="corner-header" class="corner-header" inert>
-    <a href="#top" id="brand-home" class="corner-header__brand" aria-label="Casa Sorel, return to top">Casa Sorel</a>
+    <a href="#top" id="brand-home" class="corner-header__brand" aria-label="La Casa De Papel, return to top">La Casa De
+      Papel</a>
     <div class="corner-header__actions">
       <button type="button" class="cta-btn cta-btn--ghost" data-open-dialog="notes-dialog">House notes</button>
       <button type="button" class="cta-btn cta-btn--solid" data-open-dialog="booking-dialog">Reserve dates</button>
@@ -28,69 +32,53 @@
 
   <!-- Subtle Right-Edge Chapter Rail (clickable scene jumps) -->
   <nav id="chapter-rail" class="chapter-rail" aria-label="Residence chapters">
-    <button type="button" class="chapter-dot is-current" data-jump="0.00" aria-label="Opening cover" title="Opening cover"></button>
+    <button type="button" class="chapter-dot is-current" data-jump="0.00" aria-label="Opening cover"
+      title="Opening cover"></button>
     <button type="button" class="chapter-dot" data-jump="0.29" aria-label="The Salon" title="The Salon"></button>
-    <button type="button" class="chapter-dot" data-jump="0.50" aria-label="The Canopy Suite" title="The Canopy Suite"></button>
-    <button type="button" class="chapter-dot" data-jump="0.72" aria-label="The Pool and Table" title="The Pool and Table"></button>
-    <button type="button" class="chapter-dot" data-jump="0.96" aria-label="Reserve Casa Sorel" title="Reserve Casa Sorel"></button>
+    <button type="button" class="chapter-dot" data-jump="0.50" aria-label="The Canopy Suite"
+      title="The Canopy Suite"></button>
+    <button type="button" class="chapter-dot" data-jump="0.72" aria-label="The Pool and Table"
+      title="The Pool and Table"></button>
+    <button type="button" class="chapter-dot" data-jump="0.96" aria-label="Reserve La Casa De Papel"
+      title="Reserve La Casa De Papel"></button>
   </nav>
 
-  <main id="stage" class="stage" aria-label="Casa Sorel residence tour">
+  <main id="stage" class="stage" aria-label="La Casa De Papel residence tour">
     <!-- Overscanned 16:9 Photographic Stage (single unbroken plates, zero double walls) -->
     <div id="stage-frame" class="stage-frame">
-      <section class="scene" id="scene-1" data-scene="1" aria-label="Casa Sorel coastal terrace">
+      <section class="scene" id="scene-1" data-scene="1" aria-label="La Casa De Papel coastal terrace">
         <div class="layer layer--base" data-layer="s1-base">
-          <img
-            src="./assets/layers/s1-scene-3840.webp"
-            width="3840"
-            height="2160"
+          <img src="./assets/layers/s1-scene-3840.webp" width="3840" height="2160"
             alt="Sunlit pale limestone coastal villa terrace with infinity pool overlooking a calm cerulean sea"
-            fetchpriority="high"
-          >
+            fetchpriority="high">
         </div>
       </section>
 
       <section class="scene" id="scene-2" data-scene="2" aria-label="The Salon">
         <div class="layer layer--base" data-layer="s2-base">
-          <img
-            src="./assets/layers/s2-scene-3840.webp"
-            width="3840"
-            height="2160"
-            alt="Limewashed limestone villa salon with tall sage-green shuttered French doors, teak daybed, and woven cane chair"
-          >
+          <img src="./assets/layers/s2-scene-3840.webp" width="3840" height="2160"
+            alt="Limewashed limestone villa salon with tall sage-green shuttered French doors, teak daybed, and woven cane chair">
         </div>
       </section>
 
       <section class="scene" id="scene-3" data-scene="3" aria-label="The Canopy Suite">
         <div class="layer layer--base" data-layer="s3-base">
-          <img
-            src="./assets/layers/s3-scene-3840.webp"
-            width="3840"
-            height="2160"
-            alt="Sunlit architectural bedroom with four-poster oiled teak canopy bed draped in sheer ivory linen and tall timber shutters"
-          >
+          <img src="./assets/layers/s3-scene-3840.webp" width="3840" height="2160"
+            alt="Sunlit architectural bedroom with four-poster oiled teak canopy bed draped in sheer ivory linen and tall timber shutters">
         </div>
       </section>
 
       <section class="scene" id="scene-4" data-scene="4" aria-label="The Pool and Dining Terrace">
         <div class="layer layer--base" data-layer="s4-base">
-          <img
-            src="./assets/layers/s4-scene-3840.webp"
-            width="3840"
-            height="2160"
-            alt="Private pale limestone infinity swimming pool beside a linen-draped outdoor dining table with stoneware and fresh figs"
-          >
+          <img src="./assets/layers/s4-scene-3840.webp" width="3840" height="2160"
+            alt="Private pale limestone infinity swimming pool beside a linen-draped outdoor dining table with stoneware and fresh figs">
         </div>
       </section>
 
-      <section class="scene scene--dark" id="scene-5" data-scene="5" aria-label="Reserve Casa Sorel">
+      <section class="scene scene--dark" id="scene-5" data-scene="5" aria-label="Reserve La Casa De Papel">
         <div class="layer layer--base" data-layer="s5-base">
-          <img
-            src="./assets/layers/s5-scene-3840.webp"
-            width="3840"
-            height="2160"
-            alt="Twilight Mediterranean sea terrace with warm glowing arched limestone windows and two teak lounge chairs"
-          >
+          <img src="./assets/layers/s5-scene-3840.webp" width="3840" height="2160"
+            alt="Twilight Mediterranean sea terrace with warm glowing arched limestone windows and two teak lounge chairs">
         </div>
       </section>
     </div>
@@ -100,7 +88,7 @@
       <!-- Scene 1: Monumental Cover Title + Architectural Estate Strip -->
       <div class="cover-overlay" data-copy="1">
         <div class="cover-head">
-          <h1 class="cover-title">Casa Sorel</h1>
+          <h1 class="cover-title">La Casa De Papel</h1>
           <p class="cover-subtitle">A private Mediterranean limestone residence, let to one party at a time.</p>
         </div>
 
@@ -120,7 +108,8 @@
             </div>
           </dl>
           <div class="cover-strip__actions">
-            <button type="button" class="cta-btn cta-btn--solid" data-open-dialog="booking-dialog">Reserve dates</button>
+            <button type="button" class="cta-btn cta-btn--solid" data-open-dialog="booking-dialog">Reserve
+              dates</button>
             <button type="button" class="cta-btn cta-btn--ghost" data-jump="0.29">Tour the house</button>
           </div>
         </div>
@@ -129,7 +118,8 @@
       <!-- Scene 2: The Salon -->
       <div class="copy-pocket copy-pocket--s2" data-copy="2">
         <h2>A whole house, never shared</h2>
-        <p>Tall sage-green shuttered doors open the salon to sea air and cypress shade. Oiled teak daybeds and woven cane seating give your party the entire limewashed floor to stretch out.</p>
+        <p>Tall sage-green shuttered doors open the salon to sea air and cypress shade. Oiled teak daybeds and woven
+          cane seating give your party the entire limewashed floor to stretch out.</p>
         <dl class="pocket-ledger">
           <div>
             <dt>Finishes</dt>
@@ -149,7 +139,8 @@
       <!-- Scene 3: The Canopy Suite -->
       <div class="copy-pocket copy-pocket--s3" data-copy="3">
         <h2>Morning light through louvered timber</h2>
-        <p>The main suite holds a four-poster oiled teak bed dressed in washed ivory linen. Open the tall timber shutters at dawn for cross-breeze straight off the water.</p>
+        <p>The main suite holds a four-poster oiled teak bed dressed in washed ivory linen. Open the tall timber
+          shutters at dawn for cross-breeze straight off the water.</p>
         <dl class="pocket-ledger">
           <div>
             <dt>Bedding</dt>
@@ -169,7 +160,8 @@
       <!-- Scene 4: The Pool & Table -->
       <div class="copy-pocket copy-pocket--s4" data-copy="4">
         <h2>Long lunches beside private water</h2>
-        <p>The limestone infinity pool and linen-set dining terrace belong solely to your stay. We stock the kitchen before arrival, or arrange a local cook for evening tables.</p>
+        <p>The limestone infinity pool and linen-set dining terrace belong solely to your stay. We stock the kitchen
+          before arrival, or arrange a local cook for evening tables.</p>
         <ul class="pocket-list">
           <li>Private limestone pool open from dawn through twilight</li>
           <li>Outdoor dining table for six with handmade stoneware</li>
@@ -185,9 +177,12 @@
 
         <div class="finale-picker" aria-label="Quick stay window selector">
           <div class="finale-tabs" role="radiogroup" aria-label="Stay window">
-            <button type="button" class="finale-tab is-selected" data-window="weekend" aria-pressed="true">Weekend (Thu-Sun)</button>
-            <button type="button" class="finale-tab" data-window="midweek" aria-pressed="false">Midweek (Mon-Fri)</button>
-            <button type="button" class="finale-tab" data-window="week" aria-pressed="false">Full week (Sat-Sat)</button>
+            <button type="button" class="finale-tab is-selected" data-window="weekend" aria-pressed="true">Weekend
+              (Thu-Sun)</button>
+            <button type="button" class="finale-tab" data-window="midweek" aria-pressed="false">Midweek
+              (Mon-Fri)</button>
+            <button type="button" class="finale-tab" data-window="week" aria-pressed="false">Full week
+              (Sat-Sat)</button>
           </div>
           <p class="finale-dates" id="finale-dates">Next available window calculated automatically</p>
         </div>
@@ -204,8 +199,10 @@
         </dl>
 
         <div class="finale-actions">
-          <button type="button" class="cta-btn cta-btn--ivory" data-open-dialog="booking-dialog">Reserve these dates</button>
-          <button type="button" class="cta-btn cta-btn--ivory-ghost" data-open-dialog="notes-dialog">House notes</button>
+          <button type="button" class="cta-btn cta-btn--ivory" data-open-dialog="booking-dialog">Reserve these
+            dates</button>
+          <button type="button" class="cta-btn cta-btn--ivory-ghost" data-open-dialog="notes-dialog">House
+            notes</button>
         </div>
       </div>
 
@@ -228,10 +225,11 @@
     <div class="modal__sheet">
       <div class="modal__head">
         <div>
-          <h2 id="booking-dialog-title">Reserve Casa Sorel</h2>
+          <h2 id="booking-dialog-title">Reserve La Casa De Papel</h2>
           <p class="modal__sub" id="modal-stay-summary">Direct enquiries go straight to the house steward.</p>
         </div>
-        <button type="button" class="modal__close" data-close-dialog aria-label="Close reservation sheet">&times;</button>
+        <button type="button" class="modal__close" data-close-dialog
+          aria-label="Close reservation sheet">&times;</button>
       </div>
 
       <dl class="modal__facts">
@@ -292,7 +290,8 @@
         <fieldset class="addons">
           <legend>Optional house preparations</legend>
           <div class="addons__list">
-            <label class="check-item"><input type="checkbox" name="addon" value="pantry"> Pre-arrival pantry stocking</label>
+            <label class="check-item"><input type="checkbox" name="addon" value="pantry"> Pre-arrival pantry
+              stocking</label>
             <label class="check-item"><input type="checkbox" name="addon" value="cook"> Private evening cook</label>
             <label class="check-item"><input type="checkbox" name="addon" value="transfer"> Airport transfer</label>
           </div>
@@ -317,7 +316,7 @@
       <div class="modal__head">
         <div>
           <h2 id="notes-dialog-title">House notes</h2>
-          <p class="modal__sub">Practical details for a stay at Casa Sorel.</p>
+          <p class="modal__sub">Practical details for a stay at La Casa De Papel.</p>
         </div>
         <button type="button" class="modal__close" data-close-dialog aria-label="Close house notes">&times;</button>
       </div>
@@ -325,19 +324,23 @@
       <dl class="notes-list">
         <div>
           <dt>Single-party letting</dt>
-          <dd>The residence, limestone infinity pool, dining terrace, and gardens are reserved exclusively for one booking at a time.</dd>
+          <dd>The residence, limestone infinity pool, dining terrace, and gardens are reserved exclusively for one
+            booking at a time.</dd>
         </div>
         <div>
           <dt>Pantry and dining</dt>
-          <dd>The kitchen is stocked ahead of arrival to your notes, and a local cook can be arranged for private dinners on the terrace.</dd>
+          <dd>The kitchen is stocked ahead of arrival to your notes, and a local cook can be arranged for private
+            dinners on the terrace.</dd>
         </div>
         <div>
           <dt>Arrival and departure</dt>
-          <dd>Keys are handed over in person from afternoon onward, with morning departure times agreed directly with the house steward.</dd>
+          <dd>Keys are handed over in person from afternoon onward, with morning departure times agreed directly with
+            the house steward.</dd>
         </div>
         <div>
           <dt>Stay windows</dt>
-          <dd>Thursday to Sunday weekends (3 nights), Monday to Friday midweek stays (4 nights), and Saturday to Saturday full weeks (7 nights). Changeover mornings are reserved for housekeeping.</dd>
+          <dd>Thursday to Sunday weekends (3 nights), Monday to Friday midweek stays (4 nights), and Saturday to
+            Saturday full weeks (7 nights). Changeover mornings are reserved for housekeeping.</dd>
         </div>
       </dl>
 
@@ -349,4 +352,5 @@
 
   <script src="./app.js" defer></script>
 </body>
+
 </html>
